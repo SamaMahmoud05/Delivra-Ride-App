@@ -1,0 +1,34 @@
+
+Client:      |Mahnoud
+Phone:       |4545
+Pickup:      |kn
+Destination: |nkn
+Offer:       |50
+-----------------------------
+
+
+Client:      |jkn
+Phone:       |55
+Pickup:      |kln
+Destination: |kk
+Offer:       |50
+-----------------------------
+
+client rating is: 4 out of 5
+================================
+Client:      |Mahmoud
+Phone:       |01273647177
+Pickup:      |Toukh
+Destination: |Benha
+Offer:       |100
+-----------------------------
+
+client rating is: 4 out of 5
+================================
+Client:      |Mahmoud
+Phone:       |01273647177
+Pickup:      |Toukh
+Destination: |Benha
+Offer:       |50
+-----------------------------
+
